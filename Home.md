@@ -79,13 +79,12 @@ sp_gift_bag
 ```
 
 ## Logout
-### 0301. 用户退出
+### 0301. 用户退出 `url&sToken=N08XnftF`
 ```
   "command":"logout",
   "options":"logout",
 
-  "userId":"15810167906",
-  "sessionToken":"N08XnftF",
+  "userId":"795",
 ```
 
 ## Account
@@ -314,8 +313,7 @@ sp_gift_bag
 
   "petalkId":"362",
 ```
-
-### 0704_关注广场说说列表
+0704_关注广场说说列表
 ```
   "command":"petalk",
   "options":"focusList",
@@ -324,8 +322,7 @@ sp_gift_bag
   "id":"",
   "pageSize":"10",
 ```
-
-### 0705_热门说说列表
+0705_热门说说列表
 ```
   "command":"petalk",
   "options":"hotList",
@@ -334,7 +331,7 @@ sp_gift_bag
   "pageIndex":"0",
   "pageSize":"10",
 ```
-### 0706_用户说说列表
+0706_用户说说列表
 ```
   "command":"petalk",
   "options":"userList",
@@ -345,7 +342,7 @@ sp_gift_bag
   "pageSize":"20",
   "currPetId":"61",
 ```
-### 0707_标签说说列表
+0707_标签说说列表
 ```
   "command":"petalk",
   "options":"tagList",
@@ -355,7 +352,7 @@ sp_gift_bag
   "pageIndex":"0",
   "pageSize":"10",
 ```
-### 0708_同品种宠物的说说列表
+0708_同品种宠物的说说列表
 ```
   "command":"petalk",
   "options":"petBreed",
@@ -365,7 +362,7 @@ sp_gift_bag
   "pageIndex":"0",
   "pageSize":"10",
 ```
-### 0709_频道说说列表
+0709_频道说说列表
 ```
   "command":"petalk",
   "options":"channel",
@@ -375,7 +372,7 @@ sp_gift_bag
   "pageIndex":"0",
   "pageSize":"10",
 ```
-### 0710_所有说说列表
+0710_所有说说列表
 ```
   "command":"petalk",
   "options":"all",
@@ -509,11 +506,12 @@ sp_gift_bag
   "id":"1090",
 ```
 
-### 1004_狗狗搜索（不带任何查询条件即为所有的列表）
+### 1004_狗狗搜索
 ```
   "command":"mall",
   "options":"dogSearch",
 
+  "keyword":"雪山",
   "type":"6",
   "size":"1",
   "sex":"1",
@@ -538,7 +536,7 @@ sp_gift_bag
   "command":"mall",
   "options":"generalSearch",
 
-  "name":"雪山",
+  "keyword":"雪山",
   "pageIndex":"1",
   "pageSize":"10",
 ```
@@ -564,12 +562,8 @@ sp_gift_bag
   "command":"mall",
   "options":"shopSearch",
 
-  "shopName":"犬舍",
+  "keyword":"犬舍",
   "pageIndex":"1",
   "pageSize":"10",
 ```
-
-
-
-
 
